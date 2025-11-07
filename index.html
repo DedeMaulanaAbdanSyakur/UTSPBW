@@ -1,0 +1,1024 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FinLearn Academy - Kuasai Trading dan Keuangan Digital dari Ahlinya</title>
+    <meta name="description" content="Pelajari trading forex, cryptocurrency, dan manajemen keuangan dari ahli berpengalaman. Bergabung dengan ribuan trader sukses di Indonesia.">
+    
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+</head>
+<body class="bg-background text-text-primary overflow-x-hidden">
+    <nav class="fixed top-0 w-full bg-background/95 backdrop-blur-sm border-b border-surface-light z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center">
+                    <svg class="w-8 h-8 text-primary mr-3" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+                    </svg>
+                    <span class="text-xl font-bold text-primary font-poppins">FinLearn Academy</span>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#tentang" class="text-text-secondary hover:text-primary transition-250">Tentang</a>
+                    <a href="#kursus" class="text-text-secondary hover:text-primary transition-250">Kursus</a>
+                    <a href="#instruktur" class="text-text-secondary hover:text-primary transition-250">Instruktur</a>
+                    <a href="#testimoni" class="text-text-secondary hover:text-primary transition-250">Testimoni</a>
+                    <a href="#kontak" class="text-text-secondary hover:text-primary transition-250">Kontak</a>
+                    <button class="btn-primary">Mulai Belajar</button>
+                </div>
+                <button class="md:hidden text-text-primary" id="mobile-menu-btn">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+        <div class="md:hidden hidden" id="mobile-menu">
+            <div class="px-2 pt-2 pb-3 space-y-1 bg-surface">
+                <a href="#tentang" class="block px-3 py-2 text-text-secondary hover:text-primary">Tentang</a>
+                <a href="#kursus" class="block px-3 py-2 text-text-secondary hover:text-primary">Kursus</a>
+                <a href="#instruktur" class="block px-3 py-2 text-text-secondary hover:text-primary">Instruktur</a>
+                <a href="#testimoni" class="block px-3 py-2 text-text-secondary hover:text-primary">Testimoni</a>
+                <a href="#kontak" class="block px-3 py-2 text-text-secondary hover:text-primary">Kontak</a>
+                <button class="btn-primary w-full mt-4">Mulai Belajar</button>
+            </div>
+        </div>
+    </nav>
+
+    <section class="relative min-h-screen flex items-center justify-center overflow-hidden pt-16">
+        <div class="absolute inset-0 bg-gradient-to-br from-background via-surface to-background"></div>
+        <div class="absolute inset-0 opacity-10">
+            <img src="assets/image/bg.jpg" 
+                 alt="Financial charts and trading graphs background" 
+                 class="w-full h-full object-cover"
+                 >
+        </div>
+        
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div class="fade-in">
+                <h1 class="text-4xl md:text-6xl font-bold mb-6 text-shadow">
+                    Kuasai Trading dan <span class="text-primary">Keuangan Digital</span> dari Ahlinya
+                </h1>
+                <p class="text-xl md:text-2xl text-text-secondary mb-8 max-w-3xl mx-auto">
+                    Pelajari strategi trading forex, cryptocurrency, dan manajemen keuangan dari mentor berpengalaman. 
+                    Raih kebebasan finansial dengan pendidikan yang terbukti.
+                </p>
+                
+                <div class="flex flex-wrap justify-center gap-8 mb-12">
+                    <div class="text-center">
+                        <div class="text-3xl font-bold text-primary" id="student-counter">5,247</div>
+                        <div class="text-sm text-text-secondary">Siswa Aktif</div>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-3xl font-bold text-accent" id="profit-counter">187%</div>
+                        <div class="text-sm text-text-secondary">Rata-rata Profit</div>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-3xl font-bold text-secondary" id="experience-counter">15</div>
+                        <div class="text-sm text-text-secondary">Tahun Pengalaman</div>
+                    </div>
+                </div>
+
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <button class="btn-primary text-lg px-8 py-4 hover:scale-105 transform transition-all duration-250">
+                        Mulai Belajar Sekarang
+                    </button>
+                    <button class="border border-primary text-primary px-8 py-4 rounded-lg hover:bg-primary hover:text-slate-900 transition-250">
+                        Lihat Demo Gratis
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="fixed bottom-4 left-4 z-40 space-y-2" id="notifications">
+            <div class="bg-surface border border-primary/20 rounded-lg p-3 text-sm max-w-xs notification-item">
+                <div class="flex items-center">
+                    <div class="w-2 h-2 bg-accent rounded-full mr-2"></div>
+                    <span><strong>Andi S.</strong> baru saja mendaftar kursus Trading Forex</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 bg-surface" id="masalah">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 fade-in">
+                <h2 class="text-3xl md:text-4xl font-bold mb-6">Apakah Anda Mengalami Masalah Ini?</h2>
+                <p class="text-xl text-text-secondary max-w-3xl mx-auto">
+                    Jutaan orang Indonesia terjebak dalam siklus keuangan yang sama
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="card text-center fade-in hover:transform hover:scale-105 transition-all duration-250">
+                    <div class="w-16 h-16 bg-error/20 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <svg class="w-8 h-8 text-error" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4">Gaji Stagnan</h3>
+                    <p class="text-text-secondary">
+                        Gaji bulanan tidak pernah cukup untuk menabung dan investasi. 
+                        Inflasi terus naik, daya beli menurun.
+                    </p>
+                    <div class="mt-4 text-error font-semibold">
+                        Inflasi 2024: 3.2%
+                    </div>
+                </div>
+
+                <div class="card text-center fade-in hover:transform hover:scale-105 transition-all duration-250">
+                    <div class="w-16 h-16 bg-warning/20 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <svg class="w-8 h-8 text-warning" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M1 21h22L12 2 1 21zm12-3h-2v-2h2v2zm0-4h-2v-4h2v4z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4">Investasi Gagal</h3>
+                    <p class="text-text-secondary">
+                        Sudah coba berbagai investasi tapi selalu rugi. 
+                        Tidak ada mentor yang membimbing dengan benar.
+                    </p>
+                    <div class="mt-4 text-warning font-semibold">
+                        87% investor pemula rugi
+                    </div>
+                </div>
+
+                <div class="card text-center fade-in hover:transform hover:scale-105 transition-all duration-250">
+                    <div class="w-16 h-16 bg-error/20 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <svg class="w-8 h-8 text-error" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4">Tidak Ada Panduan</h3>
+                    <p class="text-text-secondary">
+                        Belajar sendiri dari YouTube dan artikel gratis. 
+                        Informasi tidak terstruktur dan sering menyesatkan.
+                    </p>
+                    <div class="mt-4 text-error font-semibold">
+                        Waktu terbuang sia-sia
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20" id="tentang">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div class="fade-in">
+                    <h2 class="text-3xl md:text-4xl font-bold mb-6">
+                        Solusi Lengkap untuk <span class="text-primary">Kebebasan Finansial</span> Anda
+                    </h2>
+                    <p class="text-xl text-text-secondary mb-8">
+                        FinLearn Academy menyediakan pendidikan keuangan digital terlengkap dengan mentor berpengalaman, 
+                        kurikulum terstruktur, dan komunitas trader sukses.
+                    </p>
+                    
+                    <div class="space-y-4 mb-8">
+                        <div class="flex items-center">
+                            <div class="w-6 h-6 bg-accent rounded-full flex items-center justify-center mr-4">
+                                <svg class="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+                                </svg>
+                            </div>
+                            <span class="text-lg">Kurikulum terstruktur dari dasar hingga mahir</span>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="w-6 h-6 bg-accent rounded-full flex items-center justify-center mr-4">
+                                <svg class="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+                                </svg>
+                            </div>
+                            <span class="text-lg">Mentor berpengalaman 15+ tahun di pasar finansial</span>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="w-6 h-6 bg-accent rounded-full flex items-center justify-center mr-4">
+                                <svg class="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+                                </svg>
+                            </div>
+                            <span class="text-lg">Komunitas trader aktif untuk sharing strategi</span>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="w-6 h-6 bg-accent rounded-full flex items-center justify-center mr-4">
+                                <svg class="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+                                </svg>
+                            </div>
+                            <span class="text-lg">Garansi 30 hari uang kembali</span>
+                        </div>
+                    </div>
+
+                    <button class="btn-primary text-lg px-8 py-4">
+                        Bergabung Sekarang
+                    </button>
+                </div>
+
+                <div class="fade-in">
+                    <div class="relative">
+                        <img src="assets/image/1.jpg" 
+                             alt="Professional trader analyzing financial charts on multiple monitors" 
+                             class="rounded-lg shadow-lg w-full h-96 object-cover"
+                             onerror="this.src='https://images.pexels.com/photos/6802042/pexels-photo-6802042.jpeg?auto=compress&cs=tinysrgb&w=2940'; this.onerror=null;">
+                        <div class="absolute inset-0 bg-gradient-to-t from-background/50 to-transparent rounded-lg"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 bg-surface" id="kursus">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 fade-in">
+                <h2 class="text-3xl md:text-4xl font-bold mb-6">Kursus Unggulan Kami</h2>
+                <p class="text-xl text-text-secondary max-w-3xl mx-auto">
+                    Pilih program pembelajaran yang sesuai dengan tujuan finansial Anda
+                </p>
+            </div>
+
+            <div class="flex flex-wrap justify-center gap-4 mb-12 fade-in">
+                <button class="course-filter active bg-primary text-slate-900 px-6 py-2 rounded-full font-semibold" data-filter="all">
+                    Semua Kursus
+                </button>
+                <button class="course-filter bg-surface-light text-text-secondary px-6 py-2 rounded-full hover:bg-primary hover:text-slate-900 transition-250" data-filter="beginner">
+                    Pemula
+                </button>
+                <button class="course-filter bg-surface-light text-text-secondary px-6 py-2 rounded-full hover:bg-primary hover:text-slate-900 transition-250" data-filter="intermediate">
+                    Menengah
+                </button>
+                <button class="course-filter bg-surface-light text-text-secondary px-6 py-2 rounded-full hover:bg-primary hover:text-slate-900 transition-250" data-filter="advanced">
+                    Mahir
+                </button>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="card course-card hover:transform hover:scale-105 transition-all duration-250 fade-in" data-level="beginner">
+                    <div class="relative mb-4">
+                        <img src="https://images.unsplash.com/photo-1630540926052-5c8a71baf0fb" 
+                             alt="Forex trading charts and currency pairs analysis" 
+                             class="w-full h-48 object-cover rounded-lg"
+                             onerror="this.src='https://images.pexels.com/photos/6801648/pexels-photo-6801648.jpeg?auto=compress&cs=tinysrgb&w=800'; this.onerror=null;">
+                        <div class="absolute top-2 left-2 bg-accent text-white px-2 py-1 rounded text-sm font-semibold">
+                            Pemula
+                        </div>
+                        <div class="absolute top-2 right-2 bg-background/80 text-white px-2 py-1 rounded text-sm">
+                            8 Minggu
+                        </div>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Trading Forex Dasar</h3>
+                    <p class="text-text-secondary mb-4 text-sm">
+                        Pelajari fundamental trading forex dari nol hingga bisa profit konsisten. 
+                        Cocok untuk pemula yang ingin memulai karir trading.
+                    </p>
+                    <div class="flex items-center justify-between mb-4">
+                        <div class="text-2xl font-bold text-primary">Rp 1.500.000</div>
+                        <div class="text-sm text-text-secondary line-through">Rp 2.000.000</div>
+                    </div>
+                    <div class="flex items-center mb-4 text-sm text-text-secondary">
+                        <svg class="w-4 h-4 mr-1" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                        </svg>
+                        <span class="mr-4">4.9 (1,247 ulasan)</span>
+                        <svg class="w-4 h-4 mr-1" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                        </svg>
+                        <span>2,341 siswa</span>
+                    </div>
+                    <button class="w-full bg-secondary text-white py-2 rounded-lg hover:bg-secondary-600 transition-250 mb-2">
+                        Pelajari Lebih Lanjut
+                    </button>
+                    <button class="w-full btn-primary">
+                        Daftar Sekarang
+                    </button>
+                </div>
+
+                <div class="card course-card hover:transform hover:scale-105 transition-all duration-250 fade-in" data-level="intermediate">
+                    <div class="relative mb-4">
+                        <img src="https://images.unsplash.com/photo-1643962577481-4ff81600e439" 
+                             alt="Technical analysis charts with candlesticks and indicators" 
+                             class="w-full h-48 object-cover rounded-lg"
+                             onerror="this.src='https://images.pixabay.com/photo/2016/11/27/21/42/stock-1863880_1280.jpg'; this.onerror=null;">
+                        <div class="absolute top-2 left-2 bg-warning text-slate-900 px-2 py-1 rounded text-sm font-semibold">
+                            Menengah
+                        </div>
+                        <div class="absolute top-2 right-2 bg-background/80 text-white px-2 py-1 rounded text-sm">
+                            12 Minggu
+                        </div>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Analisis Teknikal & Fundamental</h3>
+                    <p class="text-text-secondary mb-4 text-sm">
+                        Kuasai analisis mendalam untuk prediksi pergerakan harga yang akurat. 
+                        Tingkatkan win rate trading Anda.
+                    </p>
+                    <div class="flex items-center justify-between mb-4">
+                        <div class="text-2xl font-bold text-primary">Rp 2.500.000</div>
+                        <div class="text-sm text-text-secondary line-through">Rp 3.200.000</div>
+                    </div>
+                    <div class="flex items-center mb-4 text-sm text-text-secondary">
+                        <svg class="w-4 h-4 mr-1" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                        </svg>
+                        <span class="mr-4">4.8 (892 ulasan)</span>
+                        <svg class="w-4 h-4 mr-1" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                        </svg>
+                        <span>1,567 siswa</span>
+                    </div>
+                    <button class="w-full bg-secondary text-white py-2 rounded-lg hover:bg-secondary-600 transition-250 mb-2">
+                        Pelajari Lebih Lanjut
+                    </button>
+                    <button class="w-full btn-primary">
+                        Daftar Sekarang
+                    </button>
+                </div>
+
+                <div class="card course-card hover:transform hover:scale-105 transition-all duration-250 fade-in" data-level="beginner">
+                    <div class="relative mb-4">
+                        <img src="https://images.unsplash.com/photo-1664575602276-acd073f104c1" 
+                             alt="Personal finance planning with calculator and financial documents" 
+                             class="w-full h-48 object-cover rounded-lg"
+                             onerror="this.src='https://images.pexels.com/photos/6801874/pexels-photo-6801874.jpeg?auto=compress&cs=tinysrgb&w=800'; this.onerror=null;">
+                        <div class="absolute top-2 left-2 bg-accent text-white px-2 py-1 rounded text-sm font-semibold">
+                            Pemula
+                        </div>
+                        <div class="absolute top-2 right-2 bg-background/80 text-white px-2 py-1 rounded text-sm">
+                            6 Minggu
+                        </div>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Manajemen Keuangan Pribadi</h3>
+                    <p class="text-text-secondary mb-4 text-sm">
+                        Atur keuangan pribadi dengan benar, buat budget yang efektif, 
+                        dan rencanakan masa depan finansial yang cerah.
+                    </p>
+                    <div class="flex items-center justify-between mb-4">
+                        <div class="text-2xl font-bold text-primary">Rp 999.000</div>
+                        <div class="text-sm text-text-secondary line-through">Rp 1.500.000</div>
+                    </div>
+                    <div class="flex items-center mb-4 text-sm text-text-secondary">
+                        <svg class="w-4 h-4 mr-1" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                        </svg>
+                        <span class="mr-4">4.9 (2,156 ulasan)</span>
+                        <svg class="w-4 h-4 mr-1" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                        </svg>
+                        <span>3,892 siswa</span>
+                    </div>
+                    <button class="w-full bg-secondary text-white py-2 rounded-lg hover:bg-secondary-600 transition-250 mb-2">
+                        Pelajari Lebih Lanjut
+                    </button>
+                    <button class="w-full btn-primary">
+                        Daftar Sekarang
+                    </button>
+                </div>
+
+                <div class="card course-card hover:transform hover:scale-105 transition-all duration-250 fade-in" data-level="intermediate">
+                    <div class="relative mb-4">
+                        <img src="https://images.unsplash.com/photo-1667808931296-043b333e6dd8" 
+                             alt="Cryptocurrency coins and blockchain technology visualization" 
+                             class="w-full h-48 object-cover rounded-lg"
+                             onerror="this.src='https://images.pixabay.com/photo/2017/12/12/12/44/bitcoin-3014614_1280.jpg'; this.onerror=null;">
+                        <div class="absolute top-2 left-2 bg-warning text-slate-900 px-2 py-1 rounded text-sm font-semibold">
+                            Menengah
+                        </div>
+                        <div class="absolute top-2 right-2 bg-background/80 text-white px-2 py-1 rounded text-sm">
+                            10 Minggu
+                        </div>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Pengantar Cryptocurrency</h3>
+                    <p class="text-text-secondary mb-4 text-sm">
+                        Pahami dunia cryptocurrency, blockchain, dan cara trading crypto 
+                        yang aman dan menguntungkan.
+                    </p>
+                    <div class="flex items-center justify-between mb-4">
+                        <div class="text-2xl font-bold text-primary">Rp 1.999.000</div>
+                        <div class="text-sm text-text-secondary line-through">Rp 2.800.000</div>
+                    </div>
+                    <div class="flex items-center mb-4 text-sm text-text-secondary">
+                        <svg class="w-4 h-4 mr-1" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                        </svg>
+                        <span class="mr-4">4.7 (743 ulasan)</span>
+                        <svg class="w-4 h-4 mr-1" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                        </svg>
+                        <span>1,234 siswa</span>
+                    </div>
+                    <button class="w-full bg-secondary text-white py-2 rounded-lg hover:bg-secondary-600 transition-250 mb-2">
+                        Pelajari Lebih Lanjut
+                    </button>
+                    <button class="w-full btn-primary">
+                        Daftar Sekarang
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20" id="instruktur">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 fade-in">
+                <h2 class="text-3xl md:text-4xl font-bold mb-6">Instruktur Berpengalaman</h2>
+                <p class="text-xl text-text-secondary max-w-3xl mx-auto">
+                    Belajar langsung dari para ahli yang telah terbukti sukses di pasar finansial
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="card text-center hover:transform hover:scale-105 transition-all duration-250 fade-in">
+                    <div class="relative mb-6">
+                        <img src="assets/image/sugih.jpg" 
+                             alt="Professional male instructor in business suit" 
+                             class="w-32 h-32 rounded-full mx-auto object-cover border-4 border-primary"
+                             >
+                        <div class="absolute -bottom-2 left-1/2 transform -translate-x-1/2 bg-accent text-white px-3 py-1 rounded-full text-sm font-semibold">
+                            Lead Instructor
+                        </div>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Moch.Sugih Nugraha</h3>
+                    <p class="text-primary font-semibold mb-2">Senior Forex Trader</p>
+                    <p class="text-text-secondary mb-4 text-sm">
+                        15+ tahun pengalaman trading forex dengan track record profit konsisten. 
+                        Mantan trader di bank investasi terkemuka.
+                    </p>
+                    <div class="space-y-2 mb-4">
+                        <div class="flex justify-between">
+                            <span class="text-sm text-text-secondary">Pengalaman:</span>
+                            <span class="text-sm font-semibold">15 Tahun</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-sm text-text-secondary">Rata-rata ROI:</span>
+                            <span class="text-sm font-semibold text-accent">245% per tahun</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-sm text-text-secondary">Siswa:</span>
+                            <span class="text-sm font-semibold">2,341</span>
+                        </div>
+                    </div>
+                    <div class="flex justify-center space-x-2">
+                        <a href="javascript:void(0)" class="text-secondary hover:text-primary transition-250">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                            </svg>
+                        </a>
+                        <a href="javascript:void(0)" class="text-secondary hover:text-primary transition-250">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="card text-center hover:transform hover:scale-105 transition-all duration-250 fade-in">
+                    <div class="relative mb-6">
+                        <img src="assets/image/dede.jpg" 
+                             alt="Professional female instructor smiling confidently" 
+                             class="w-32 h-32 rounded-full mx-auto object-cover border-4 border-primary"
+                            >
+                        <div class="absolute -bottom-2 left-1/2 transform -translate-x-1/2 bg-secondary text-white px-3 py-1 rounded-full text-sm font-semibold">
+                            Crypto Expert
+                        </div>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Dede Maulana A</h3>
+                    <p class="text-primary font-semibold mb-2">Cryptocurrency Specialist</p>
+                    <p class="text-text-secondary mb-4 text-sm">
+                        Pioneer cryptocurrency Indonesia dengan pengalaman 8+ tahun. 
+                        Founder komunitas crypto terbesar di Indonesia.
+                    </p>
+                    <div class="space-y-2 mb-4">
+                        <div class="flex justify-between">
+                            <span class="text-sm text-text-secondary">Pengalaman:</span>
+                            <span class="text-sm font-semibold">8 Tahun</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-sm text-text-secondary">Portfolio Growth:</span>
+                            <span class="text-sm font-semibold text-accent">1,250%</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-sm text-text-secondary">Siswa:</span>
+                            <span class="text-sm font-semibold">1,567</span>
+                        </div>
+                    </div>
+                    <div class="flex justify-center space-x-2">
+                        <a href="javascript:void(0)" class="text-secondary hover:text-primary transition-250">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                            </svg>
+                        </a>
+                        <a href="javascript:void(0)" class="text-secondary hover:text-primary transition-250">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="card text-center hover:transform hover:scale-105 transition-all duration-250 fade-in">
+                    <div class="relative mb-6">
+                        <img src="assets/image/fazri.jpg" 
+                             alt="Professional male financial advisor in business attire" 
+                             class="w-32 h-32 rounded-full mx-auto object-cover border-4 border-primary"
+                             >
+                        <div class="absolute -bottom-2 left-1/2 transform -translate-x-1/2 bg-warning text-slate-900 px-3 py-1 rounded-full text-sm font-semibold">
+                            Finance Expert
+                        </div>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">M Fazri </h3>
+                    <p class="text-primary font-semibold mb-2">Financial Planner</p>
+                    <p class="text-text-secondary mb-4 text-sm">
+                        Certified Financial Planner dengan 12+ tahun pengalaman. 
+                        Spesialis manajemen keuangan pribadi dan investasi jangka panjang.
+                    </p>
+                    <div class="space-y-2 mb-4">
+                        <div class="flex justify-between">
+                            <span class="text-sm text-text-secondary">Pengalaman:</span>
+                            <span class="text-sm font-semibold">12 Tahun</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-sm text-text-secondary">Klien Sukses:</span>
+                            <span class="text-sm font-semibold text-accent">500+</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-sm text-text-secondary">Siswa:</span>
+                            <span class="text-sm font-semibold">3,892</span>
+                        </div>
+                    </div>
+                    <div class="flex justify-center space-x-2">
+                        <a href="javascript:void(0)" class="text-secondary hover:text-primary transition-250">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                            </svg>
+                        </a>
+                        <a href="javascript:void(0)" class="text-secondary hover:text-primary transition-250">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 bg-surface" id="testimoni">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 fade-in">
+                <h2 class="text-3xl md:text-4xl font-bold mb-6">Kisah Sukses Siswa Kami</h2>
+                <p class="text-xl text-text-secondary max-w-3xl mx-auto">
+                    Ribuan siswa telah merasakan transformasi finansial setelah bergabung dengan FinLearn Academy
+                </p>
+            </div>
+
+            <div class="relative">
+                <div class="testimonial-container overflow-hidden">
+                    <div class="testimonial-track flex transition-transform duration-500 ease-in-out" id="testimonial-track">
+                        <div class="testimonial-slide flex-shrink-0 w-full">
+                            <div class="grid md:grid-cols-2 gap-8 items-center">
+                                <div class="card testimonial-quote pl-8 fade-in">
+                                    <div class="flex items-center mb-4">
+                                        <div class="flex text-primary">
+                                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                                        </div>
+                                    </div>
+                                    <blockquote class="text-lg mb-6">
+                                        "Sebelum bergabung dengan FinLearn Academy, saya hanya karyawan biasa dengan gaji UMR. 
+                                        Setelah 6 bulan belajar trading forex, sekarang saya bisa meraih profit konsisten 
+                                        Rp 15-20 juta per bulan. Hidup saya benar-benar berubah!"
+                                    </blockquote>
+                                    <div class="flex items-center">
+                                        <img src="assets/image/rizal.jpeg" 
+                                             alt="Testimonial from Rudi Hartono, successful forex trader" 
+                                             class="w-12 h-12 rounded-full mr-4 object-cover"
+                                             >
+                                        <div>
+                                            <div class="font-semibold">M Rizal Rahmadi</div>
+                                            <div class="text-sm text-text-secondary">Karyawan Bank → Trader Sukses</div>
+                                        </div>
+                                    </div>
+                                    <div class="mt-4 p-4 bg-accent/10 rounded-lg">
+                                        <div class="text-sm text-text-secondary mb-2">Pencapaian:</div>
+                                        <div class="text-2xl font-bold text-accent">Rp 18.5 juta/bulan</div>
+                                        <div class="text-sm text-text-secondary">Profit rata-rata trading</div>
+                                    </div>
+                                </div>
+                                <div class="fade-in">
+                                    <img src="assets/image/rizal.jpeg" 
+                                         alt="Success story showing trading profits and financial growth charts" 
+                                         class="rounded-lg shadow-lg w-full h-96 object-cover"
+                                         >
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="testimonial-slide flex-shrink-0 w-full">
+                            <div class="grid md:grid-cols-2 gap-8 items-center">
+                                <div class="card testimonial-quote pl-8 fade-in">
+                                    <div class="flex items-center mb-4">
+                                        <div class="flex text-primary">
+                                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                                        </div>
+                                    </div>
+                                    <blockquote class="text-lg mb-6">
+                                        "Sebagai ibu rumah tangga, saya ingin membantu suami secara finansial. 
+                                        Kursus manajemen keuangan dan crypto di FinLearn Academy membuka mata saya. 
+                                        Sekarang portfolio crypto saya sudah tumbuh 300% dalam 8 bulan!"
+                                    </blockquote>
+                                    <div class="flex items-center">
+                                        <img src="assets/image/vio.jpeg" 
+                                             alt="Testimonial from Sari Dewi, successful cryptocurrency investor" 
+                                             class="w-12 h-12 rounded-full mr-4 object-cover"
+                                             >
+                                        <div>
+                                            <div class="font-semibold">Gina Vio A</div>
+                                            <div class="text-sm text-text-secondary">Ibu Rumah Tangga → Crypto Investor</div>
+                                        </div>
+                                    </div>
+                                    <div class="mt-4 p-4 bg-accent/10 rounded-lg">
+                                        <div class="text-sm text-text-secondary mb-2">Portfolio Growth:</div>
+                                        <div class="text-2xl font-bold text-accent">+300%</div>
+                                        <div class="text-sm text-text-secondary">Dalam 8 bulan</div>
+                                    </div>
+                                </div>
+                                <div class="fade-in">
+                                    <img src="assets/image/vio.jpeg" 
+                                         alt="Cryptocurrency portfolio growth visualization with charts" 
+                                         class="rounded-lg shadow-lg w-full h-96 object-cover"
+                                         onerror="this.src='https://images.pixabay.com/photo/2017/12/12/12/44/bitcoin-3014614_1280.jpg'; this.onerror=null;">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <button class="absolute left-4 top-1/2 transform -translate-y-1/2 bg-primary text-slate-900 p-2 rounded-full hover:bg-primary-400 transition-250" id="prev-testimonial">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path>
+                    </svg>
+                </button>
+                <button class="absolute right-4 top-1/2 transform -translate-y-1/2 bg-primary text-slate-900 p-2 rounded-full hover:bg-primary-400 transition-250" id="next-testimonial">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                    </svg>
+                </button>
+
+                <div class="flex justify-center mt-8 space-x-2">
+                    <button class="w-3 h-3 bg-primary rounded-full testimonial-indicator active" data-slide="0"></button>
+                    <button class="w-3 h-3 bg-surface-light rounded-full testimonial-indicator" data-slide="1"></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="card max-w-4xl mx-auto text-center fade-in">
+                <div class="mb-8">
+                    <div class="w-20 h-20 bg-accent/20 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <svg class="w-10 h-10 text-accent" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12,1L3,5V11C3,16.55 6.84,21.74 12,23C17.16,21.74 21,16.55 21,11V5L12,1M10,17L6,13L7.41,11.59L10,14.17L16.59,7.58L18,9L10,17Z"/>
+                        </svg>
+                    </div>
+                    <h2 class="text-3xl md:text-4xl font-bold mb-6">Garansi 100% Uang Kembali</h2>
+                    <p class="text-xl text-text-secondary mb-8">
+                        Kami sangat yakin dengan kualitas pendidikan kami. Jika dalam 30 hari pertama 
+                        Anda tidak puas, kami akan mengembalikan 100% uang Anda.
+                    </p>
+                </div>
+
+                <div class="grid md:grid-cols-3 gap-8 mb-8">
+                    <div class="text-center">
+                        <div class="w-16 h-16 bg-primary/20 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <svg class="w-8 h-8 text-primary" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-lg font-semibold mb-2">30 Hari Garansi</h3>
+                        <p class="text-text-secondary text-sm">
+                            Coba semua kursus selama 30 hari penuh
+                        </p>
+                    </div>
+                    <div class="text-center">
+                        <div class="w-16 h-16 bg-secondary/20 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <svg class="w-8 h-8 text-secondary" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M7,15H9C9,16.08 10.37,17 12,17C13.63,17 15,16.08 15,15C15,13.9 13.96,13.5 11.76,12.97C9.64,12.44 7,11.78 7,9C7,7.21 8.47,5.69 10.5,5.18V3H13.5V5.18C15.53,5.69 17,7.21 17,9H15C15,7.92 13.63,7 12,7C10.37,7 9,7.92 9,9C9,10.1 10.04,10.5 12.24,11.03C14.36,11.56 17,12.22 17,15C17,16.79 15.53,18.31 13.5,18.82V21H10.5V18.82C8.47,18.31 7,16.79 7,15Z"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-lg font-semibold mb-2">Tanpa Pertanyaan</h3>
+                        <p class="text-text-secondary text-sm">
+                            Proses refund mudah tanpa pertanyaan rumit
+                        </p>
+                    </div>
+                    <div class="text-center">
+                        <div class="w-16 h-16 bg-accent/20 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <svg class="w-8 h-8 text-accent" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12,2A10,10 0 0,0 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2M16.2,16.2L11,13V7H12.5V12.2L17,14.9L16.2,16.2Z"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-lg font-semibold mb-2">Proses Cepat</h3>
+                        <p class="text-text-secondary text-sm">
+                            Refund diproses maksimal 3 hari kerja
+                        </p>
+                    </div>
+                </div>
+
+                <div class="bg-warning/10 border border-warning/20 rounded-lg p-6 mb-8">
+                    <h3 class="text-xl font-semibold text-warning mb-4">⚡ Penawaran Terbatas!</h3>
+                    <p class="text-text-secondary mb-4">
+                        Dapatkan diskon 50% untuk 100 pendaftar pertama. Tersisa:
+                    </p>
+                    <div class="flex justify-center space-x-4 mb-4">
+                        <div class="text-center">
+                            <div class="text-2xl font-bold text-warning" id="countdown-days">02</div>
+                            <div class="text-sm text-text-secondary">Hari</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-2xl font-bold text-warning" id="countdown-hours">14</div>
+                            <div class="text-sm text-text-secondary">Jam</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-2xl font-bold text-warning" id="countdown-minutes">23</div>
+                            <div class="text-sm text-text-secondary">Menit</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-2xl font-bold text-warning" id="countdown-seconds">45</div>
+                            <div class="text-sm text-text-secondary">Detik</div>
+                        </div>
+                    </div>
+                    <div class="text-sm text-text-secondary">
+                        <span class="text-error font-semibold">Sisa slot: 23 dari 100</span>
+                    </div>
+                </div>
+
+                <button class="btn-primary text-xl px-12 py-4 hover:scale-105 transform transition-all duration-250">
+                    Ambil Penawaran Sekarang
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 bg-surface" id="kontak">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 fade-in">
+                <h2 class="text-3xl md:text-4xl font-bold mb-6">Mulai Perjalanan Finansial Anda</h2>
+                <p class="text-xl text-text-secondary max-w-3xl mx-auto">
+                    Isi form di bawah untuk mendapatkan konsultasi gratis dan akses ke kursus demo
+                </p>
+            </div>
+
+            <div class="grid lg:grid-cols-2 gap-12">
+                <div class="card fade-in">
+                    <form id="enrollment-form" class="space-y-6">
+                        <div>
+                            <label for="course-selection" class="block text-sm font-semibold mb-2">Pilih Kursus</label>
+                            <select id="course-selection" name="course" class="form-input w-full" required>
+                                <option value="">Pilih kursus yang diminati</option>
+                                <option value="forex-basic">Trading Forex Dasar - Rp 1.500.000</option>
+                                <option value="technical-analysis">Analisis Teknikal & Fundamental - Rp 2.500.000</option>
+                                <option value="personal-finance">Manajemen Keuangan Pribadi - Rp 999.000</option>
+                                <option value="cryptocurrency">Pengantar Cryptocurrency - Rp 1.999.000</option>
+                            </select>
+                        </div>
+
+                        <div class="grid md:grid-cols-2 gap-4">
+                            <div>
+                                <label for="first-name" class="block text-sm font-semibold mb-2">Nama Depan</label>
+                                <input type="text" id="first-name" name="firstName" class="form-input w-full" placeholder="Masukkan nama depan" required>
+                            </div>
+                            <div>
+                                <label for="last-name" class="block text-sm font-semibold mb-2">Nama Belakang</label>
+                                <input type="text" id="last-name" name="lastName" class="form-input w-full" placeholder="Masukkan nama belakang" required>
+                            </div>
+                        </div>
+
+                        <div>
+                            <label for="email" class="block text-sm font-semibold mb-2">Email</label>
+                            <input type="email" id="email" name="email" class="form-input w-full" placeholder="nama@email.com" required>
+                            <div id="email-error" class="text-error text-sm mt-1 hidden">Format email tidak valid</div>
+                        </div>
+
+                        <div>
+                            <label for="phone" class="block text-sm font-semibold mb-2">Nomor WhatsApp</label>
+                            <input type="tel" id="phone" name="phone" class="form-input w-full" placeholder="08xxxxxxxxxx" required>
+                            <div id="phone-error" class="text-error text-sm mt-1 hidden">Nomor telepon tidak valid</div>
+                        </div>
+
+                        <div>
+                            <label for="experience" class="block text-sm font-semibold mb-2">Pengalaman Trading</label>
+                            <select id="experience" name="experience" class="form-input w-full" required>
+                                <option value="">Pilih level pengalaman</option>
+                                <option value="beginner">Pemula (Belum pernah trading)</option>
+                                <option value="some-experience">Pernah coba (1-6 bulan)</option>
+                                <option value="intermediate">Menengah (6 bulan - 2 tahun)</option>
+                                <option value="advanced">Berpengalaman (2+ tahun)</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label for="goals" class="block text-sm font-semibold mb-2">Tujuan Finansial</label>
+                            <textarea id="goals" name="goals" rows="3" class="form-input w-full" placeholder="Ceritakan tujuan finansial Anda..." required></textarea>
+                        </div>
+
+                        <div class="flex items-center">
+                            <input type="checkbox" id="terms" name="terms" class="mr-3" required>
+                            <label for="terms" class="text-sm text-text-secondary">
+                                Saya setuju dengan <a href="javascript:void(0)" class="text-primary hover:underline">syarat dan ketentuan</a> 
+                                serta <a href="javascript:void(0)" class="text-primary hover:underline">kebijakan privasi</a>
+                            </label>
+                        </div>
+
+                        <div class="flex items-center">
+                            <input type="checkbox" id="newsletter" name="newsletter" class="mr-3">
+                            <label for="newsletter" class="text-sm text-text-secondary">
+                                Saya ingin menerima tips trading dan update kursus via email
+                            </label>
+                        </div>
+
+                        <button type="submit" class="btn-primary w-full text-lg py-4 hover:scale-105 transform transition-all duration-250">
+                            Daftar Sekarang & Dapatkan Konsultasi Gratis
+                        </button>
+
+                        <div class="text-center text-sm text-text-secondary">
+                            <p>Atau hubungi kami langsung via WhatsApp:</p>
+                            <a href="https://wa.me/6285324495038" class="text-accent hover:underline font-semibold">+62 853-1449-5038</a>
+                        </div>
+                    </form>
+                </div>
+
+                <div class="space-y-8 fade-in">
+                    <div class="card">
+                        <h3 class="text-xl font-semibold mb-4">Yang Anda Dapatkan:</h3>
+                        <div class="space-y-3">
+                            <div class="flex items-center">
+                                <div class="w-6 h-6 bg-accent rounded-full flex items-center justify-center mr-3">
+                                    <svg class="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 24 24">
+                                        <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+                                    </svg>
+                                </div>
+                                <span>Konsultasi gratis 30 menit dengan mentor</span>
+                            </div>
+                            <div class="flex items-center">
+                                <div class="w-6 h-6 bg-accent rounded-full flex items-center justify-center mr-3">
+                                    <svg class="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 24 24">
+                                        <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+                                    </svg>
+                                </div>
+                                <span>Akses kursus demo gratis</span>
+                            </div>
+                            <div class="flex items-center">
+                                <div class="w-6 h-6 bg-accent rounded-full flex items-center justify-center mr-3">
+                                    <svg class="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 24 24">
+                                        <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+                                    </svg>
+                                </div>
+                                <span>E-book "Panduan Trading Pemula" senilai Rp 299.000</span>
+                            </div>
+                            <div class="flex items-center">
+                                <div class="w-6 h-6 bg-accent rounded-full flex items-center justify-center mr-3">
+                                    <svg class="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 24 24">
+                                        <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+                                    </svg>
+                                </div>
+                                <span>Akses grup WhatsApp eksklusif</span>
+                            </div>
+                            <div class="flex items-center">
+                                <div class="w-6 h-6 bg-accent rounded-full flex items-center justify-center mr-3">
+                                    <svg class="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 24 24">
+                                        <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+                                    </svg>
+                                </div>
+                                <span>Sertifikat resmi setelah menyelesaikan kursus</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <h3 class="text-xl font-semibold mb-4">Metode Pembayaran:</h3>
+                        <div class="grid grid-cols-2 gap-4">
+                            <div class="text-center p-3 bg-surface-light rounded-lg">
+                                <div class="text-2xl mb-2">🏦</div>
+                                <div class="text-sm">Transfer Bank</div>
+                            </div>
+                            <div class="text-center p-3 bg-surface-light rounded-lg">
+                                <div class="text-2xl mb-2">💳</div>
+                                <div class="text-sm">Kartu Kredit</div>
+                            </div>
+                            <div class="text-center p-3 bg-surface-light rounded-lg">
+                                <div class="text-2xl mb-2">📱</div>
+                                <div class="text-sm">E-Wallet</div>
+                            </div>
+                            <div class="text-center p-3 bg-surface-light rounded-lg">
+                                <div class="text-2xl mb-2">💰</div>
+                                <div class="text-sm">Cicilan 0%</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card bg-primary/10 border border-primary/20">
+                        <div class="text-center">
+                            <div class="text-4xl mb-4">🎯</div>
+                            <h3 class="text-xl font-semibold mb-2">Jaminan Kepuasan</h3>
+                            <p class="text-text-secondary">
+                                Lebih dari 95% siswa kami puas dengan hasil pembelajaran. 
+                                Bergabunglah dengan ribuan trader sukses lainnya!
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-background border-t border-surface-light py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center mb-4">
+                        <svg class="w-8 h-8 text-primary mr-3" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+                        </svg>
+                        <span class="text-xl font-bold text-primary font-poppins">FinLearn Academy</span>
+                    </div>
+                    <p class="text-text-secondary mb-4">
+                        Platform pendidikan keuangan digital terdepan di Indonesia. 
+                        Wujudkan kebebasan finansial Anda bersama kami.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="javascript:void(0)" class="text-text-secondary hover:text-primary transition-250">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"/></svg>
+                        </a>
+                        <a href="javascript:void(0)" class="text-text-secondary hover:text-primary transition-250">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M22.46 6c-.77.35-1.6.58-2.46.69.88-.53 1.56-1.37 1.88-2.38-.83.5-1.75.85-2.72 1.05C18.37 4.5 17.26 4 16 4c-2.35 0-4.27 1.92-4.27 4.29 0 .34.04.67.11.98C8.28 9.09 5.11 7.38 3 4.79c-.37.63-.58 1.37-.58 2.15 0 1.49.75 2.81 1.91 3.56-.71 0-1.37-.2-1.95-.5v.03c0 2.08 1.48 3.82 3.44 4.21a4.22 4.22 0 0 1-1.93.07 4.28 4.28 0 0 0 4 2.98 8.521 8.521 0 0 1-5.33 1.84c-.34 0-.68-.02-1.02-.06C3.44 20.29 5.7 21 8.12 21 16 21 20.33 14.46 20.33 8.79c0-.19 0-.37-.01-.56.84-.6 1.56-1.36 2.14-2.23z"/></svg>
+                        </a>
+                        <a href="javascript:void(0)" class="text-text-secondary hover:text-primary transition-250">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+                        </a>
+                        <a href="javascript:void(0)" class="text-text-secondary hover:text-primary transition-250">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M12.017 0C5.396 0 .029 5.367.029 11.987c0 5.079 3.158 9.417 7.618 11.174-.105-.949-.199-2.403.041-3.439.219-.937 1.406-5.957 1.406-5.957s-.359-.72-.359-1.781c0-1.663.967-2.911 2.168-2.911 1.024 0 1.518.769 1.518 1.688 0 1.029-.653 2.567-.992 3.992-.285 1.193.6 2.165 1.775 2.165 2.128 0 3.768-2.245 3.768-5.487 0-2.861-2.063-4.869-5.008-4.869-3.41 0-5.409 2.562-5.409 5.199 0 1.033.394 2.143.889 2.741.099.12.112.225.085.345-.09.375-.293 1.199-.334 1.363-.053.225-.172.271-.402.165-1.495-.69-2.433-2.878-2.433-4.646 0-3.776 2.748-7.252 7.92-7.252 4.158 0 7.392 2.967 7.392 6.923 0 4.135-2.607 7.462-6.233 7.462-1.214 0-2.357-.629-2.75-1.378l-.748 2.853c-.271 1.043-1.002 2.35-1.492 3.146C9.57 23.812 10.763 24.009 12.017 24.009c6.624 0 11.99-5.367 11.99-11.988C24.007 5.367 18.641.001.012.001z.017-.001z"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Kursus</h3>
+                    <ul class="space-y-2">
+                        <li><a href="javascript:void(0)" class="text-text-secondary hover:text-primary transition-250">Trading Forex Dasar</a></li>
+                        <li><a href="javascript:void(0)" class="text-text-secondary hover:text-primary transition-250">Analisis Teknikal</a></li>
+                        <li><a href="javascript:void(0)" class="text-text-secondary hover:text-primary transition-250">Manajemen Keuangan</a></li>
+                        <li><a href="javascript:void(0)" class="text-text-secondary hover:text-primary transition-250">Cryptocurrency</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Perusahaan</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#tentang" class="text-text-secondary hover:text-primary transition-250">Tentang Kami</a></li>
+                        <li><a href="#instruktur" class="text-text-secondary hover:text-primary transition-250">Instruktur</a></li>
+                        <li><a href="javascript:void(0)" class="text-text-secondary hover:text-primary transition-250">Karir</a></li>
+                        <li><a href="javascript:void(0)" class="text-text-secondary hover:text-primary transition-250">Blog</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Dukungan</h3>
+                    <ul class="space-y-2">
+                        <li><a href="javascript:void(0)" class="text-text-secondary hover:text-primary transition-250">Pusat Bantuan</a></li>
+                        <li><a href="javascript:void(0)" class="text-text-secondary hover:text-primary transition-250">Syarat & Ketentuan</a></li>
+                        <li><a href="javascript:void(0)" class="text-text-secondary hover:text-primary transition-250">Kebijakan Privasi</a></li>
+                        <li><a href="#kontak" class="text-text-secondary hover:text-primary transition-250">Kontak</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-surface-light mt-8 pt-8 text-center">
+                <p class="text-text-secondary">
+                    © 2025 FinLearn Academy. All Rights Reserved. | Dibuat untuk memenuhi UTS Mata Kuliah Pemrograman Berbasis Web Fakutas Teknologi Informasi Universitas Sebelas April 
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <button id="back-to-top" class="fixed bottom-8 right-8 bg-primary text-slate-900 p-3 rounded-full shadow-lg hover:bg-primary-400 transition-all duration-250 transform hover:scale-110 opacity-0 invisible">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 10l7-7m0 0l7 7m-7-7v18"></path>
+        </svg>
+    </button>
+
+    <div class="fixed bottom-0 left-0 right-0 bg-surface border-t border-surface-light p-4 md:hidden z-40" id="mobile-cta">
+        <button class="btn-primary w-full text-lg py-3">
+            Mulai Belajar Sekarang
+        </button>
+    </div>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
